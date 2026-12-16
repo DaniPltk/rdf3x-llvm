@@ -28,7 +28,7 @@ intermediate results are larger than the virtual address space.
 Using:
 ------
 
-RDF-3X currently includes three high-level executables. The first (rdf3xload)
+RDF-3X currently includes four high-level executables. The first (rdf3xload)
 is used to build a new database from an turtle/ntriples input:
 
    rdf3xload db mydata.n3
@@ -38,9 +38,10 @@ main memory is exhausted.
 Note: The loader is currently hard-coded to use 1GB of memory. This can be
 reduced by tweaking tools/rdf3xload/Sorter.cpp.
 
-After loading the database can be queried with rdf3xquery:
+After loading the database can be queried with rdf3xquery or rdf3xcompiler:
 
    rdf3xquery db
+   rdf3xcompiler db
 
 The program shows a command prompt and accept SPARQL queries, one query per
 line. Note: RDF-3X currently only supports "select" queries and relatively
