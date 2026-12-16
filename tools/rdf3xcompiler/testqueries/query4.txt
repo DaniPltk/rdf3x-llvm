@@ -1,0 +1,15 @@
+PREFIX ex: <http://example.org/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?name ?orgName ?cityName
+WHERE {
+  ?p a foaf:Person ;
+     foaf:name ?name ;
+     ex:worksAt ?org .
+
+  ?org foaf:name ?orgName ;
+       ex:locatedIn ?city .
+
+  ?city ex:name ?cityName .
+}
+LIMIT 20

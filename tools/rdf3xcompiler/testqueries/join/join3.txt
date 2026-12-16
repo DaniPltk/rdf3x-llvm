@@ -1,0 +1,7 @@
+PREFIX ex: <http://example.org/>
+
+SELECT ?p ?friend WHERE {
+  ?p ex:knows ?friend .
+  ?friend ex:age ?age .
+  FILTER(?age > 40)
+}

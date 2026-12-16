@@ -1,0 +1,11 @@
+PREFIX wsdbm: <http://db.uwaterloo.ca/~galuc/wsdbm/>
+PREFIX sorg: <http://schema.org/>
+PREFIX gr: <http://purl.org/goodrelations/>
+PREFIX rev: <http://purl.org/stuff/rev#>
+PREFIX og: <http://ogp.me/ns#>
+PREFIX foaf: <http://xmlns.com/foaf/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?v0 ?v1 ?v2 ?v3 WHERE {
+  <http://db.uwaterloo.ca/~galuc/wsdbm/User95446> wsdbm:friendOf ?v0 .
+  ?v0 wsdbm:likes ?v1 . ?v1 rev:hasReview ?v2 . ?v2 rev:reviewer ?v3
+}

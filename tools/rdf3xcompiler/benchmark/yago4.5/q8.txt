@@ -1,0 +1,13 @@
+PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+# Complex, big: pairs of people with the same birthplace, deathplace and award (self-join, ~590k rows).
+SELECT ?p1 ?p2 WHERE {
+  ?p1 schema:birthPlace ?b .
+  ?p2 schema:birthPlace ?b .
+  ?p1 schema:deathPlace ?d .
+  ?p2 schema:deathPlace ?d .
+  ?p1 schema:award ?aw .
+  ?p2 schema:award ?aw .
+  FILTER (?p1 != ?p2)
+}

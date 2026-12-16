@@ -1,0 +1,12 @@
+PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+# Complex, small: physicists who share an award and an alma mater with their doctoral advisor (cycle).
+SELECT ?student ?advisor ?award WHERE {
+  ?student rdf:type <http://yago-knowledge.org/resource/Physicist> .
+  ?student <http://yago-knowledge.org/resource/doctoralAdvisor> ?advisor .
+  ?student schema:award ?award .
+  ?advisor schema:award ?award .
+  ?advisor schema:alumniOf ?school .
+  ?student schema:alumniOf ?school .
+}

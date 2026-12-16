@@ -1,0 +1,11 @@
+PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+# Complex, small result but heavy execution: facts linking something tied to Paris to something tied to Hong Kong.
+SELECT ?p1 ?predicate ?p2 WHERE {
+  ?p1 ?x ?city1 .
+  ?city1 rdfs:label "Paris"@en .
+  ?p1 ?predicate ?p2 .
+  ?p2 ?y ?city2 .
+  ?city2 rdfs:label "Hong Kong"@en .
+}

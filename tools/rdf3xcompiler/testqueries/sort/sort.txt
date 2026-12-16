@@ -1,0 +1,7 @@
+PREFIX ex: <http://example.org/>
+
+SELECT ?person ?age
+WHERE {
+    ?person ex:age ?age .
+}
+ORDER BY ?age

@@ -1,0 +1,7 @@
+PREFIX ex: <http://example.org/>
+
+SELECT ?org ?city ?country
+WHERE {
+  ?org ex:locatedIn ?city .
+  ?city ex:country ?country .
+}

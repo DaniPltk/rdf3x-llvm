@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -uo pipefail
+echo "date:        $(date -Is)"
+echo "host:        $(hostname)"
+echo "kernel:      $(uname -sr)"
+echo "cpu:         $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2- | sed 's/^ //')"
+echo "cores:       $(nproc) online"
+echo "governor:    $(cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor 2>/dev/null || echo n/a)"
+echo "no_turbo:    $(cat /sys/devices/system/cpu/intel_pstate/no_turbo 2>/dev/null || echo n/a)"
+echo "aslr:        $(cat /proc/sys/kernel/randomize_va_space)"
+echo "thp:         $(cat /sys/kernel/mm/transparent_hugepage/enabled 2>/dev/null || echo n/a)"
+echo "memory:      $(free -h | awk '/^Mem:/{print $2" total, "$7" available"}')"
+echo "swap:        $(free -h | awk '/^Swap:/{print $2}')"
+echo "llvm:        $(llvm-config --version 2>/dev/null || echo unknown)"
+echo "gcc:         $(gcc -dumpversion 2>/dev/null || echo unknown)"
+echo "git:         $(git rev-parse --short HEAD 2>/dev/null) $(git diff --quiet 2>/dev/null && echo clean || echo DIRTY)"

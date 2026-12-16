@@ -1,0 +1,20 @@
+@prefix ex: <http://example.org/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+# person1 ex:knows → 4 objects = count 4
+ex:person1 ex:knows ex:person2 .
+ex:person1 ex:knows ex:person3 .
+ex:person1 ex:knows ex:person4 .
+ex:person1 ex:knows ex:person5 .
+
+# person2 ex:knows → 3 objects = count 3
+ex:person2 ex:knows ex:person1 .
+ex:person2 ex:knows ex:person3 .
+ex:person2 ex:knows ex:person4 .
+
+# person3 ex:knows → 2 objects = count 2
+ex:person3 ex:knows ex:person1 .
+ex:person3 ex:knows ex:person2 .
+
+# person4 ex:knows → 1 object = count 1
+ex:person4 ex:knows ex:person1 .

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/tools/rdf3xcompiler/testqueries/indexscan/scanfilter2.txt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/tools/rdf3xcompiler/testqueries/indexscan/scanfilter2.txt" />
+              <option name="updatedContent" value="PREFIX ex: &lt;http://example.org/&gt;&#10;PREFIX foaf: &lt;http://xmlns.com/foaf/0.1/&gt;&#10;&#10;SELECT ?subject ?object&#10;WHERE {&#10;  ?subject foaf:knows ?object .&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/tools/rdf3xcompiler/testqueries/indexscan/scantest.txt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/tools/rdf3xcompiler/testqueries/indexscan/scantest.txt" />
+              <option name="originalContent" value="PREFIX ex: &lt;http://example.org/&gt;&#10;&#10;SELECT ?value1 ?value2 ?value3&#10;WHERE {&#10;  ?value1 ?value2 ?value3 .&#10;}" />
+              <option name="updatedContent" value="PREFIX ex: &lt;http://example.org/&gt;&#10;&#10;SELECT ?value1 ?value2 ?value3&#10;WHERE {&#10;  ?value1 ?value2 ?value3 .&#10;  FILTER (?value1 &lt; 1000)&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

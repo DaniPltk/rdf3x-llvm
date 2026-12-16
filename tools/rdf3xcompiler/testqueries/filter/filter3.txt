@@ -1,0 +1,8 @@
+PREFIX ex: <http://example.org/>
+
+SELECT ?person ?age
+WHERE {
+    ?person ex:age ?age .
+
+    FILTER IN (?person, <http://example.org/person2005>, <http://example.org/person1950>, <http://example.org/person1905>)
+}

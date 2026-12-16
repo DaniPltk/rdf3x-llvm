@@ -1,0 +1,91 @@
+SYS:=$(shell uname)
+
+CXX:=g++
+CXXFLAGS:=-g -O3 -Wall -Wextra -rdynamic
+ifeq ($(USER),neumann)
+CXXFLAGS:=$(CXXFLAGS) -Werror
+endif
+CXXFLAGS-gtest:=-Wno-missing-field-initializers
+# LLVM is found through llvm-config rather than a hardcoded version, so the
+# same tree builds on machines with different LLVM installs. Pick a specific
+# one with e.g.  make LLVM_CONFIG=llvm-config-21
+LLVM_CONFIG?=$(shell command -v llvm-config 2>/dev/null)
+ifeq ($(LLVM_CONFIG),)
+$(error no llvm-config found -- install llvm-dev, or pass LLVM_CONFIG=llvm-config-<version>)
+endif
+LLVM_VERSION_MAJOR:=$(shell $(LLVM_CONFIG) --version | cut -d. -f1)
+LLVM_INCLUDEDIR:=$(shell $(LLVM_CONFIG) --includedir)
+
+CXXFLAGS:=$(CXXFLAGS) -I$(LLVM_INCLUDEDIR) -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+IFLAGS:=-Iinclude
+IFLAGS-gtest:=-Igtest/include -Igtest
+IFLAGS-test:=-Igtest/include
+OBJEXT:=.o
+EXEEXT:=
+TARGET:=-o 
+EXETARGET:=-o
+
+nativefile=$(1)
+
+# Compiler for the runtime-helper bitcode (see the RuntimeHelper.bc rule in
+# Makefile). The versioned binaries are preferred so the bitcode is produced by
+# the same LLVM that rdf3xcompiler links against: a module in a newer bitcode
+# format than the JIT can parse fails at run time, not at build time. Override
+# on the command line, e.g.  make CLANGXX=clang++-21
+CLANGXX?=$(shell command -v clang++-$(LLVM_VERSION_MAJOR) 2>/dev/null || command -v clang++ 2>/dev/null)
+# Merges the per-source bitcode into the single module rdf3xcompiler loads.
+LLVMLINK?=$(shell command -v llvm-link-$(LLVM_VERSION_MAJOR) 2>/dev/null || command -v llvm-link 2>/dev/null)
+# The bitcode must see exactly the same headers and defines as the .o build,
+# or the JIT'd code addresses operator fields at the wrong offsets. Only the
+# flags that are irrelevant to layout are dropped: -g (bloats the module that
+# is linked into every query), -rdynamic (a link flag), and the warning flags
+# (the same file is already compiled with them by the normal .o rule, and
+# clang adds ~30 warnings of its own from the LLVM headers).
+BCFLAGS=$(filter-out -g -rdynamic -Werror -Wall -Wextra,$(CXXFLAGS))
+
+define checkdir
+@mkdir -p $(dir $@)
+endef
+
+ifeq ($(CXX),icc)
+CXXFLAGS:=-g -O3
+LIBS:=-lstdc++ -lpthread
+FORCELIBS:=1
+endif
+
+ifeq ($(LINEEDITOR),)
+ifeq ($(wildcard lineeditor/LineEditor.cpp),lineeditor/LineEditor.cpp)
+LINEEDITOR:=1
+endif
+endif
+
+ifeq ($(LINEEDITOR),1)
+CXXFLAGS:=$(CXXFLAGS) -DCONFIG_LINEEDITOR
+endif
+
+ifeq ($(FORCELIBS),)
+
+LIBS:=-lpthread -lLLVM-$(LLVM_VERSION_MAJOR) $(shell $(LLVM_CONFIG) --ldflags)
+
+ifeq ($(SYS),SunOS)
+LIBS:=$(LIBS) -lsocket -lnsl
+endif
+
+ifeq ($(SYS),Darwin)
+CXXFLAGS:=$(CXXFLAGS) -DCONFIG_DARWIN -Wno-error -m64
+endif
+
+ifneq ($(SYS),Darwin)
+LIBS:=$(LIBS) -lrt
+endif
+
+ifeq ($(LINEEDITOR),1)
+LIBFILE-termcap:=-ltermcap
+endif
+
+endif
+
+define buildexe
+$(CXX) $(EXETARGET)$@ $(CXXFLAGS) $(CXXFLAGS-$(subst $(PREFIX),,$(basename $@))) $(IFLAGS) $(filter %$(OBJEXT),$^) $(foreach file,$(LIBS-$(patsubst $(PREFIX)%$(EXEEXT),%,$@)),$(LIBFILE-$(file))) $(LIBS)
+endef
+

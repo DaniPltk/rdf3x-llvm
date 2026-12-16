@@ -1,0 +1,1463 @@
+@prefix ex: <http://example.org/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+ex:person1 a foaf:Person ;
+    foaf:name "Person 1" ;
+    ex:age 21 ;
+    ex:knows ex:person2 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person2 a foaf:Person ;
+    foaf:name "Person 2" ;
+    ex:age 22 ;
+    ex:knows ex:person3 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person3 a foaf:Person ;
+    foaf:name "Person 3" ;
+    ex:age 23 ;
+    ex:knows ex:person4 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person4 a foaf:Person ;
+    foaf:name "Person 4" ;
+    ex:age 24 ;
+    ex:knows ex:person5 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person5 a foaf:Person ;
+    foaf:name "Person 5" ;
+    ex:age 25 ;
+    ex:knows ex:person6 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person6 a foaf:Person ;
+    foaf:name "Person 6" ;
+    ex:age 26 ;
+    ex:knows ex:person7 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person7 a foaf:Person ;
+    foaf:name "Person 7" ;
+    ex:age 27 ;
+    ex:knows ex:person8 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person8 a foaf:Person ;
+    foaf:name "Person 8" ;
+    ex:age 28 ;
+    ex:knows ex:person9 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person9 a foaf:Person ;
+    foaf:name "Person 9" ;
+    ex:age 29 ;
+    ex:knows ex:person10 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person10 a foaf:Person ;
+    foaf:name "Person 10" ;
+    ex:age 30 ;
+    ex:knows ex:person11 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person11 a foaf:Person ;
+    foaf:name "Person 11" ;
+    ex:age 31 ;
+    ex:knows ex:person12 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person12 a foaf:Person ;
+    foaf:name "Person 12" ;
+    ex:age 32 ;
+    ex:knows ex:person13 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person13 a foaf:Person ;
+    foaf:name "Person 13" ;
+    ex:age 33 ;
+    ex:knows ex:person14 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person14 a foaf:Person ;
+    foaf:name "Person 14" ;
+    ex:age 34 ;
+    ex:knows ex:person15 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person15 a foaf:Person ;
+    foaf:name "Person 15" ;
+    ex:age 35 ;
+    ex:knows ex:person16 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person16 a foaf:Person ;
+    foaf:name "Person 16" ;
+    ex:age 36 ;
+    ex:knows ex:person17 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person17 a foaf:Person ;
+    foaf:name "Person 17" ;
+    ex:age 37 ;
+    ex:knows ex:person18 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person18 a foaf:Person ;
+    foaf:name "Person 18" ;
+    ex:age 38 ;
+    ex:knows ex:person19 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person19 a foaf:Person ;
+    foaf:name "Person 19" ;
+    ex:age 39 ;
+    ex:knows ex:person20 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person20 a foaf:Person ;
+    foaf:name "Person 20" ;
+    ex:age 40 ;
+    ex:knows ex:person21 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person21 a foaf:Person ;
+    foaf:name "Person 21" ;
+    ex:age 41 ;
+    ex:knows ex:person22 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person22 a foaf:Person ;
+    foaf:name "Person 22" ;
+    ex:age 42 ;
+    ex:knows ex:person23 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person23 a foaf:Person ;
+    foaf:name "Person 23" ;
+    ex:age 43 ;
+    ex:knows ex:person24 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person24 a foaf:Person ;
+    foaf:name "Person 24" ;
+    ex:age 44 ;
+    ex:knows ex:person25 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person25 a foaf:Person ;
+    foaf:name "Person 25" ;
+    ex:age 45 ;
+    ex:knows ex:person26 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person26 a foaf:Person ;
+    foaf:name "Person 26" ;
+    ex:age 46 ;
+    ex:knows ex:person27 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person27 a foaf:Person ;
+    foaf:name "Person 27" ;
+    ex:age 47 ;
+    ex:knows ex:person28 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person28 a foaf:Person ;
+    foaf:name "Person 28" ;
+    ex:age 48 ;
+    ex:knows ex:person29 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person29 a foaf:Person ;
+    foaf:name "Person 29" ;
+    ex:age 49 ;
+    ex:knows ex:person30 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person30 a foaf:Person ;
+    foaf:name "Person 30" ;
+    ex:age 20 ;
+    ex:knows ex:person31 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person31 a foaf:Person ;
+    foaf:name "Person 31" ;
+    ex:age 21 ;
+    ex:knows ex:person32 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person32 a foaf:Person ;
+    foaf:name "Person 32" ;
+    ex:age 22 ;
+    ex:knows ex:person33 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person33 a foaf:Person ;
+    foaf:name "Person 33" ;
+    ex:age 23 ;
+    ex:knows ex:person34 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person34 a foaf:Person ;
+    foaf:name "Person 34" ;
+    ex:age 24 ;
+    ex:knows ex:person35 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person35 a foaf:Person ;
+    foaf:name "Person 35" ;
+    ex:age 25 ;
+    ex:knows ex:person36 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person36 a foaf:Person ;
+    foaf:name "Person 36" ;
+    ex:age 26 ;
+    ex:knows ex:person37 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person37 a foaf:Person ;
+    foaf:name "Person 37" ;
+    ex:age 27 ;
+    ex:knows ex:person38 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person38 a foaf:Person ;
+    foaf:name "Person 38" ;
+    ex:age 28 ;
+    ex:knows ex:person39 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person39 a foaf:Person ;
+    foaf:name "Person 39" ;
+    ex:age 29 ;
+    ex:knows ex:person40 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person40 a foaf:Person ;
+    foaf:name "Person 40" ;
+    ex:age 30 ;
+    ex:knows ex:person41 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person41 a foaf:Person ;
+    foaf:name "Person 41" ;
+    ex:age 31 ;
+    ex:knows ex:person42 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person42 a foaf:Person ;
+    foaf:name "Person 42" ;
+    ex:age 32 ;
+    ex:knows ex:person43 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person43 a foaf:Person ;
+    foaf:name "Person 43" ;
+    ex:age 33 ;
+    ex:knows ex:person44 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person44 a foaf:Person ;
+    foaf:name "Person 44" ;
+    ex:age 34 ;
+    ex:knows ex:person45 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person45 a foaf:Person ;
+    foaf:name "Person 45" ;
+    ex:age 35 ;
+    ex:knows ex:person46 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person46 a foaf:Person ;
+    foaf:name "Person 46" ;
+    ex:age 36 ;
+    ex:knows ex:person47 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person47 a foaf:Person ;
+    foaf:name "Person 47" ;
+    ex:age 37 ;
+    ex:knows ex:person48 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person48 a foaf:Person ;
+    foaf:name "Person 48" ;
+    ex:age 38 ;
+    ex:knows ex:person49 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person49 a foaf:Person ;
+    foaf:name "Person 49" ;
+    ex:age 39 ;
+    ex:knows ex:person50 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person50 a foaf:Person ;
+    foaf:name "Person 50" ;
+    ex:age 40 ;
+    ex:knows ex:person51 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person51 a foaf:Person ;
+    foaf:name "Person 51" ;
+    ex:age 41 ;
+    ex:knows ex:person52 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person52 a foaf:Person ;
+    foaf:name "Person 52" ;
+    ex:age 42 ;
+    ex:knows ex:person53 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person53 a foaf:Person ;
+    foaf:name "Person 53" ;
+    ex:age 43 ;
+    ex:knows ex:person54 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person54 a foaf:Person ;
+    foaf:name "Person 54" ;
+    ex:age 44 ;
+    ex:knows ex:person55 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person55 a foaf:Person ;
+    foaf:name "Person 55" ;
+    ex:age 45 ;
+    ex:knows ex:person56 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person56 a foaf:Person ;
+    foaf:name "Person 56" ;
+    ex:age 46 ;
+    ex:knows ex:person57 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person57 a foaf:Person ;
+    foaf:name "Person 57" ;
+    ex:age 47 ;
+    ex:knows ex:person58 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person58 a foaf:Person ;
+    foaf:name "Person 58" ;
+    ex:age 48 ;
+    ex:knows ex:person59 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person59 a foaf:Person ;
+    foaf:name "Person 59" ;
+    ex:age 49 ;
+    ex:knows ex:person60 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person60 a foaf:Person ;
+    foaf:name "Person 60" ;
+    ex:age 20 ;
+    ex:knows ex:person61 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person61 a foaf:Person ;
+    foaf:name "Person 61" ;
+    ex:age 21 ;
+    ex:knows ex:person62 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person62 a foaf:Person ;
+    foaf:name "Person 62" ;
+    ex:age 22 ;
+    ex:knows ex:person63 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person63 a foaf:Person ;
+    foaf:name "Person 63" ;
+    ex:age 23 ;
+    ex:knows ex:person64 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person64 a foaf:Person ;
+    foaf:name "Person 64" ;
+    ex:age 24 ;
+    ex:knows ex:person65 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person65 a foaf:Person ;
+    foaf:name "Person 65" ;
+    ex:age 25 ;
+    ex:knows ex:person66 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person66 a foaf:Person ;
+    foaf:name "Person 66" ;
+    ex:age 26 ;
+    ex:knows ex:person67 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person67 a foaf:Person ;
+    foaf:name "Person 67" ;
+    ex:age 27 ;
+    ex:knows ex:person68 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person68 a foaf:Person ;
+    foaf:name "Person 68" ;
+    ex:age 28 ;
+    ex:knows ex:person69 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person69 a foaf:Person ;
+    foaf:name "Person 69" ;
+    ex:age 29 ;
+    ex:knows ex:person70 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person70 a foaf:Person ;
+    foaf:name "Person 70" ;
+    ex:age 30 ;
+    ex:knows ex:person71 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person71 a foaf:Person ;
+    foaf:name "Person 71" ;
+    ex:age 31 ;
+    ex:knows ex:person72 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person72 a foaf:Person ;
+    foaf:name "Person 72" ;
+    ex:age 32 ;
+    ex:knows ex:person73 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person73 a foaf:Person ;
+    foaf:name "Person 73" ;
+    ex:age 33 ;
+    ex:knows ex:person74 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person74 a foaf:Person ;
+    foaf:name "Person 74" ;
+    ex:age 34 ;
+    ex:knows ex:person75 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person75 a foaf:Person ;
+    foaf:name "Person 75" ;
+    ex:age 35 ;
+    ex:knows ex:person76 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person76 a foaf:Person ;
+    foaf:name "Person 76" ;
+    ex:age 36 ;
+    ex:knows ex:person77 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person77 a foaf:Person ;
+    foaf:name "Person 77" ;
+    ex:age 37 ;
+    ex:knows ex:person78 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person78 a foaf:Person ;
+    foaf:name "Person 78" ;
+    ex:age 38 ;
+    ex:knows ex:person79 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person79 a foaf:Person ;
+    foaf:name "Person 79" ;
+    ex:age 39 ;
+    ex:knows ex:person80 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person80 a foaf:Person ;
+    foaf:name "Person 80" ;
+    ex:age 40 ;
+    ex:knows ex:person81 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person81 a foaf:Person ;
+    foaf:name "Person 81" ;
+    ex:age 41 ;
+    ex:knows ex:person82 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person82 a foaf:Person ;
+    foaf:name "Person 82" ;
+    ex:age 42 ;
+    ex:knows ex:person83 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person83 a foaf:Person ;
+    foaf:name "Person 83" ;
+    ex:age 43 ;
+    ex:knows ex:person84 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person84 a foaf:Person ;
+    foaf:name "Person 84" ;
+    ex:age 44 ;
+    ex:knows ex:person85 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person85 a foaf:Person ;
+    foaf:name "Person 85" ;
+    ex:age 45 ;
+    ex:knows ex:person86 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person86 a foaf:Person ;
+    foaf:name "Person 86" ;
+    ex:age 46 ;
+    ex:knows ex:person87 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person87 a foaf:Person ;
+    foaf:name "Person 87" ;
+    ex:age 47 ;
+    ex:knows ex:person88 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person88 a foaf:Person ;
+    foaf:name "Person 88" ;
+    ex:age 48 ;
+    ex:knows ex:person89 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person89 a foaf:Person ;
+    foaf:name "Person 89" ;
+    ex:age 49 ;
+    ex:knows ex:person90 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person90 a foaf:Person ;
+    foaf:name "Person 90" ;
+    ex:age 20 ;
+    ex:knows ex:person91 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person91 a foaf:Person ;
+    foaf:name "Person 91" ;
+    ex:age 21 ;
+    ex:knows ex:person92 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person92 a foaf:Person ;
+    foaf:name "Person 92" ;
+    ex:age 22 ;
+    ex:knows ex:person93 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person93 a foaf:Person ;
+    foaf:name "Person 93" ;
+    ex:age 23 ;
+    ex:knows ex:person94 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person94 a foaf:Person ;
+    foaf:name "Person 94" ;
+    ex:age 24 ;
+    ex:knows ex:person95 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person95 a foaf:Person ;
+    foaf:name "Person 95" ;
+    ex:age 25 ;
+    ex:knows ex:person96 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person96 a foaf:Person ;
+    foaf:name "Person 96" ;
+    ex:age 26 ;
+    ex:knows ex:person97 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person97 a foaf:Person ;
+    foaf:name "Person 97" ;
+    ex:age 27 ;
+    ex:knows ex:person98 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person98 a foaf:Person ;
+    foaf:name "Person 98" ;
+    ex:age 28 ;
+    ex:knows ex:person99 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person99 a foaf:Person ;
+    foaf:name "Person 99" ;
+    ex:age 29 ;
+    ex:knows ex:person100 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person100 a foaf:Person ;
+    foaf:name "Person 100" ;
+    ex:age 30 ;
+    ex:knows ex:person101 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person101 a foaf:Person ;
+    foaf:name "Person 101" ;
+    ex:age 31 ;
+    ex:knows ex:person102 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person102 a foaf:Person ;
+    foaf:name "Person 102" ;
+    ex:age 32 ;
+    ex:knows ex:person103 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person103 a foaf:Person ;
+    foaf:name "Person 103" ;
+    ex:age 33 ;
+    ex:knows ex:person104 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person104 a foaf:Person ;
+    foaf:name "Person 104" ;
+    ex:age 34 ;
+    ex:knows ex:person105 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person105 a foaf:Person ;
+    foaf:name "Person 105" ;
+    ex:age 35 ;
+    ex:knows ex:person106 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person106 a foaf:Person ;
+    foaf:name "Person 106" ;
+    ex:age 36 ;
+    ex:knows ex:person107 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person107 a foaf:Person ;
+    foaf:name "Person 107" ;
+    ex:age 37 ;
+    ex:knows ex:person108 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person108 a foaf:Person ;
+    foaf:name "Person 108" ;
+    ex:age 38 ;
+    ex:knows ex:person109 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person109 a foaf:Person ;
+    foaf:name "Person 109" ;
+    ex:age 39 ;
+    ex:knows ex:person110 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person110 a foaf:Person ;
+    foaf:name "Person 110" ;
+    ex:age 40 ;
+    ex:knows ex:person111 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person111 a foaf:Person ;
+    foaf:name "Person 111" ;
+    ex:age 41 ;
+    ex:knows ex:person112 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person112 a foaf:Person ;
+    foaf:name "Person 112" ;
+    ex:age 42 ;
+    ex:knows ex:person113 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person113 a foaf:Person ;
+    foaf:name "Person 113" ;
+    ex:age 43 ;
+    ex:knows ex:person114 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person114 a foaf:Person ;
+    foaf:name "Person 114" ;
+    ex:age 44 ;
+    ex:knows ex:person115 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person115 a foaf:Person ;
+    foaf:name "Person 115" ;
+    ex:age 45 ;
+    ex:knows ex:person116 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person116 a foaf:Person ;
+    foaf:name "Person 116" ;
+    ex:age 46 ;
+    ex:knows ex:person117 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person117 a foaf:Person ;
+    foaf:name "Person 117" ;
+    ex:age 47 ;
+    ex:knows ex:person118 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person118 a foaf:Person ;
+    foaf:name "Person 118" ;
+    ex:age 48 ;
+    ex:knows ex:person119 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person119 a foaf:Person ;
+    foaf:name "Person 119" ;
+    ex:age 49 ;
+    ex:knows ex:person120 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person120 a foaf:Person ;
+    foaf:name "Person 120" ;
+    ex:age 20 ;
+    ex:knows ex:person121 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person121 a foaf:Person ;
+    foaf:name "Person 121" ;
+    ex:age 21 ;
+    ex:knows ex:person122 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person122 a foaf:Person ;
+    foaf:name "Person 122" ;
+    ex:age 22 ;
+    ex:knows ex:person123 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person123 a foaf:Person ;
+    foaf:name "Person 123" ;
+    ex:age 23 ;
+    ex:knows ex:person124 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person124 a foaf:Person ;
+    foaf:name "Person 124" ;
+    ex:age 24 ;
+    ex:knows ex:person125 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person125 a foaf:Person ;
+    foaf:name "Person 125" ;
+    ex:age 25 ;
+    ex:knows ex:person126 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person126 a foaf:Person ;
+    foaf:name "Person 126" ;
+    ex:age 26 ;
+    ex:knows ex:person127 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person127 a foaf:Person ;
+    foaf:name "Person 127" ;
+    ex:age 27 ;
+    ex:knows ex:person128 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person128 a foaf:Person ;
+    foaf:name "Person 128" ;
+    ex:age 28 ;
+    ex:knows ex:person129 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person129 a foaf:Person ;
+    foaf:name "Person 129" ;
+    ex:age 29 ;
+    ex:knows ex:person130 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person130 a foaf:Person ;
+    foaf:name "Person 130" ;
+    ex:age 30 ;
+    ex:knows ex:person131 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person131 a foaf:Person ;
+    foaf:name "Person 131" ;
+    ex:age 31 ;
+    ex:knows ex:person132 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person132 a foaf:Person ;
+    foaf:name "Person 132" ;
+    ex:age 32 ;
+    ex:knows ex:person133 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person133 a foaf:Person ;
+    foaf:name "Person 133" ;
+    ex:age 33 ;
+    ex:knows ex:person134 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person134 a foaf:Person ;
+    foaf:name "Person 134" ;
+    ex:age 34 ;
+    ex:knows ex:person135 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person135 a foaf:Person ;
+    foaf:name "Person 135" ;
+    ex:age 35 ;
+    ex:knows ex:person136 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person136 a foaf:Person ;
+    foaf:name "Person 136" ;
+    ex:age 36 ;
+    ex:knows ex:person137 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person137 a foaf:Person ;
+    foaf:name "Person 137" ;
+    ex:age 37 ;
+    ex:knows ex:person138 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person138 a foaf:Person ;
+    foaf:name "Person 138" ;
+    ex:age 38 ;
+    ex:knows ex:person139 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person139 a foaf:Person ;
+    foaf:name "Person 139" ;
+    ex:age 39 ;
+    ex:knows ex:person140 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person140 a foaf:Person ;
+    foaf:name "Person 140" ;
+    ex:age 40 ;
+    ex:knows ex:person141 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person141 a foaf:Person ;
+    foaf:name "Person 141" ;
+    ex:age 41 ;
+    ex:knows ex:person142 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person142 a foaf:Person ;
+    foaf:name "Person 142" ;
+    ex:age 42 ;
+    ex:knows ex:person143 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person143 a foaf:Person ;
+    foaf:name "Person 143" ;
+    ex:age 43 ;
+    ex:knows ex:person144 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person144 a foaf:Person ;
+    foaf:name "Person 144" ;
+    ex:age 44 ;
+    ex:knows ex:person145 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person145 a foaf:Person ;
+    foaf:name "Person 145" ;
+    ex:age 45 ;
+    ex:knows ex:person146 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person146 a foaf:Person ;
+    foaf:name "Person 146" ;
+    ex:age 46 ;
+    ex:knows ex:person147 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person147 a foaf:Person ;
+    foaf:name "Person 147" ;
+    ex:age 47 ;
+    ex:knows ex:person148 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person148 a foaf:Person ;
+    foaf:name "Person 148" ;
+    ex:age 48 ;
+    ex:knows ex:person149 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person149 a foaf:Person ;
+    foaf:name "Person 149" ;
+    ex:age 49 ;
+    ex:knows ex:person150 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person150 a foaf:Person ;
+    foaf:name "Person 150" ;
+    ex:age 20 ;
+    ex:knows ex:person151 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person151 a foaf:Person ;
+    foaf:name "Person 151" ;
+    ex:age 21 ;
+    ex:knows ex:person152 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person152 a foaf:Person ;
+    foaf:name "Person 152" ;
+    ex:age 22 ;
+    ex:knows ex:person153 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person153 a foaf:Person ;
+    foaf:name "Person 153" ;
+    ex:age 23 ;
+    ex:knows ex:person154 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person154 a foaf:Person ;
+    foaf:name "Person 154" ;
+    ex:age 24 ;
+    ex:knows ex:person155 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person155 a foaf:Person ;
+    foaf:name "Person 155" ;
+    ex:age 25 ;
+    ex:knows ex:person156 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person156 a foaf:Person ;
+    foaf:name "Person 156" ;
+    ex:age 26 ;
+    ex:knows ex:person157 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person157 a foaf:Person ;
+    foaf:name "Person 157" ;
+    ex:age 27 ;
+    ex:knows ex:person158 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person158 a foaf:Person ;
+    foaf:name "Person 158" ;
+    ex:age 28 ;
+    ex:knows ex:person159 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person159 a foaf:Person ;
+    foaf:name "Person 159" ;
+    ex:age 29 ;
+    ex:knows ex:person160 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person160 a foaf:Person ;
+    foaf:name "Person 160" ;
+    ex:age 30 ;
+    ex:knows ex:person161 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person161 a foaf:Person ;
+    foaf:name "Person 161" ;
+    ex:age 31 ;
+    ex:knows ex:person162 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person162 a foaf:Person ;
+    foaf:name "Person 162" ;
+    ex:age 32 ;
+    ex:knows ex:person163 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person163 a foaf:Person ;
+    foaf:name "Person 163" ;
+    ex:age 33 ;
+    ex:knows ex:person164 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person164 a foaf:Person ;
+    foaf:name "Person 164" ;
+    ex:age 34 ;
+    ex:knows ex:person165 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person165 a foaf:Person ;
+    foaf:name "Person 165" ;
+    ex:age 35 ;
+    ex:knows ex:person166 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person166 a foaf:Person ;
+    foaf:name "Person 166" ;
+    ex:age 36 ;
+    ex:knows ex:person167 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person167 a foaf:Person ;
+    foaf:name "Person 167" ;
+    ex:age 37 ;
+    ex:knows ex:person168 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person168 a foaf:Person ;
+    foaf:name "Person 168" ;
+    ex:age 38 ;
+    ex:knows ex:person169 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person169 a foaf:Person ;
+    foaf:name "Person 169" ;
+    ex:age 39 ;
+    ex:knows ex:person170 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person170 a foaf:Person ;
+    foaf:name "Person 170" ;
+    ex:age 40 ;
+    ex:knows ex:person171 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person171 a foaf:Person ;
+    foaf:name "Person 171" ;
+    ex:age 41 ;
+    ex:knows ex:person172 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person172 a foaf:Person ;
+    foaf:name "Person 172" ;
+    ex:age 42 ;
+    ex:knows ex:person173 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person173 a foaf:Person ;
+    foaf:name "Person 173" ;
+    ex:age 43 ;
+    ex:knows ex:person174 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person174 a foaf:Person ;
+    foaf:name "Person 174" ;
+    ex:age 44 ;
+    ex:knows ex:person175 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person175 a foaf:Person ;
+    foaf:name "Person 175" ;
+    ex:age 45 ;
+    ex:knows ex:person176 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person176 a foaf:Person ;
+    foaf:name "Person 176" ;
+    ex:age 46 ;
+    ex:knows ex:person177 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person177 a foaf:Person ;
+    foaf:name "Person 177" ;
+    ex:age 47 ;
+    ex:knows ex:person178 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person178 a foaf:Person ;
+    foaf:name "Person 178" ;
+    ex:age 48 ;
+    ex:knows ex:person179 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person179 a foaf:Person ;
+    foaf:name "Person 179" ;
+    ex:age 49 ;
+    ex:knows ex:person180 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person180 a foaf:Person ;
+    foaf:name "Person 180" ;
+    ex:age 20 ;
+    ex:knows ex:person181 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person181 a foaf:Person ;
+    foaf:name "Person 181" ;
+    ex:age 21 ;
+    ex:knows ex:person182 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person182 a foaf:Person ;
+    foaf:name "Person 182" ;
+    ex:age 22 ;
+    ex:knows ex:person183 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person183 a foaf:Person ;
+    foaf:name "Person 183" ;
+    ex:age 23 ;
+    ex:knows ex:person184 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person184 a foaf:Person ;
+    foaf:name "Person 184" ;
+    ex:age 24 ;
+    ex:knows ex:person185 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person185 a foaf:Person ;
+    foaf:name "Person 185" ;
+    ex:age 25 ;
+    ex:knows ex:person186 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person186 a foaf:Person ;
+    foaf:name "Person 186" ;
+    ex:age 26 ;
+    ex:knows ex:person187 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person187 a foaf:Person ;
+    foaf:name "Person 187" ;
+    ex:age 27 ;
+    ex:knows ex:person188 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person188 a foaf:Person ;
+    foaf:name "Person 188" ;
+    ex:age 28 ;
+    ex:knows ex:person189 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person189 a foaf:Person ;
+    foaf:name "Person 189" ;
+    ex:age 29 ;
+    ex:knows ex:person190 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person190 a foaf:Person ;
+    foaf:name "Person 190" ;
+    ex:age 30 ;
+    ex:knows ex:person191 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:person191 a foaf:Person ;
+    foaf:name "Person 191" ;
+    ex:age 31 ;
+    ex:knows ex:person192 ;
+    ex:livesIn ex:city2 ;
+    ex:worksAt ex:org2 .
+
+ex:person192 a foaf:Person ;
+    foaf:name "Person 192" ;
+    ex:age 32 ;
+    ex:knows ex:person193 ;
+    ex:livesIn ex:city3 ;
+    ex:worksAt ex:org3 .
+
+ex:person193 a foaf:Person ;
+    foaf:name "Person 193" ;
+    ex:age 33 ;
+    ex:knows ex:person194 ;
+    ex:livesIn ex:city4 ;
+    ex:worksAt ex:org4 .
+
+ex:person194 a foaf:Person ;
+    foaf:name "Person 194" ;
+    ex:age 34 ;
+    ex:knows ex:person195 ;
+    ex:livesIn ex:city5 ;
+    ex:worksAt ex:org5 .
+
+ex:person195 a foaf:Person ;
+    foaf:name "Person 195" ;
+    ex:age 35 ;
+    ex:knows ex:person196 ;
+    ex:livesIn ex:city6 ;
+    ex:worksAt ex:org1 .
+
+ex:person196 a foaf:Person ;
+    foaf:name "Person 196" ;
+    ex:age 36 ;
+    ex:knows ex:person197 ;
+    ex:livesIn ex:city7 ;
+    ex:worksAt ex:org2 .
+
+ex:person197 a foaf:Person ;
+    foaf:name "Person 197" ;
+    ex:age 37 ;
+    ex:knows ex:person198 ;
+    ex:livesIn ex:city8 ;
+    ex:worksAt ex:org3 .
+
+ex:person198 a foaf:Person ;
+    foaf:name "Person 198" ;
+    ex:age 38 ;
+    ex:knows ex:person199 ;
+    ex:livesIn ex:city9 ;
+    ex:worksAt ex:org4 .
+
+ex:person199 a foaf:Person ;
+    foaf:name "Person 199" ;
+    ex:age 39 ;
+    ex:knows ex:person200 ;
+    ex:livesIn ex:city10 ;
+    ex:worksAt ex:org5 .
+
+ex:person200 a foaf:Person ;
+    foaf:name "Person 200" ;
+    ex:age 40 ;
+    ex:knows ex:person1 ;
+    ex:livesIn ex:city1 ;
+    ex:worksAt ex:org1 .
+
+ex:city1 a ex:City ;
+    ex:name "City 1" ;
+    ex:country "Country 2" .
+
+ex:city2 a ex:City ;
+    ex:name "City 2" ;
+    ex:country "Country 3" .
+
+ex:city3 a ex:City ;
+    ex:name "City 3" ;
+    ex:country "Country 1" .
+
+ex:city4 a ex:City ;
+    ex:name "City 4" ;
+    ex:country "Country 2" .
+
+ex:city5 a ex:City ;
+    ex:name "City 5" ;
+    ex:country "Country 3" .
+
+ex:city6 a ex:City ;
+    ex:name "City 6" ;
+    ex:country "Country 1" .
+
+ex:city7 a ex:City ;
+    ex:name "City 7" ;
+    ex:country "Country 2" .
+
+ex:city8 a ex:City ;
+    ex:name "City 8" ;
+    ex:country "Country 3" .
+
+ex:city9 a ex:City ;
+    ex:name "City 9" ;
+    ex:country "Country 1" .
+
+ex:city10 a ex:City ;
+    ex:name "City 10" ;
+    ex:country "Country 2" .
+
+ex:org1 a foaf:Organization ;
+    foaf:name "Organization 1" ;
+    ex:locatedIn ex:city2 .
+
+ex:org2 a foaf:Organization ;
+    foaf:name "Organization 2" ;
+    ex:locatedIn ex:city3 .
+
+ex:org3 a foaf:Organization ;
+    foaf:name "Organization 3" ;
+    ex:locatedIn ex:city4 .
+
+ex:org4 a foaf:Organization ;
+    foaf:name "Organization 4" ;
+    ex:locatedIn ex:city5 .
+
+ex:org5 a foaf:Organization ;
+    foaf:name "Organization 5" ;
+    ex:locatedIn ex:city6 .
+

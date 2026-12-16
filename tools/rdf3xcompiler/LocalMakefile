@@ -1,0 +1,11 @@
+src_tools_rdf3xcompiler:=				\
+	tools/rdf3xcompiler/rdf3xcompiler.cpp
+
+# The bitcode is a prerequisite, not an input: rdf3xcompiler loads it at run
+# time, but it has to be regenerated alongside the binary or the JIT'd code
+# addresses operator fields at offsets from stale headers. $(buildexe) links
+# only the $(OBJEXT) prerequisites, so it stays off the link line.
+$(PREFIX)rdf3xcompiler$(EXEEXT): $(addprefix $(PREFIX),$(src_tools_rdf3xcompiler:.cpp=$(OBJEXT)) $(src_infra:.cpp=$(OBJEXT)) $(src_rts:.cpp=$(OBJEXT)) $(src_cts:.cpp=$(OBJEXT))) $(runtimehelper_bc)
+	$(buildexe)
+
+LIBS-rdf3xcompiler:=termcap

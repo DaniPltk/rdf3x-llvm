@@ -1,0 +1,8 @@
+PREFIX bench: <http://localhost/vocabulary/bench/>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX swrc: <http://swrc.ontoware.org/ontology#>
+SELECT DISTINCT ?p WHERE { ?doc dcterms:references ?bag . ?bag ?member ?cited . ?cited dc:creator ?q . ?other dc:creator ?q . ?other dc:creator ?p . ?doc dc:creator ?p . FILTER (?p != ?q) }

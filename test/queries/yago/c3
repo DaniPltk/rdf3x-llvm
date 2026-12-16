@@ -1,0 +1,8 @@
+select ?p1 ?predicate ?p2
+where {
+   ?p1 [] ?city1 .
+   ?city1 <http://www.w3.org/2000/01/rdf-schema#label> "Paris" .
+   ?p1 ?predicate ?p2 .
+   ?p2 [] ?city2 .
+   ?city2 <http://www.w3.org/2000/01/rdf-schema#label> "Hong Kong" .
+}

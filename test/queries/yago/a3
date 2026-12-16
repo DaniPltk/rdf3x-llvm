@@ -1,0 +1,10 @@
+select distinct ?name ?country
+where {
+   ?p <http://www.w3.org/2000/01/rdf-schema#label> ?name .
+   { ?p <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://yago-knowledge.org/resource/wordnet_actor_109765278> }
+   union
+   { ?p <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://yago-knowledge.org/resource/wordnet_athlete_109820263> }
+   ?p <http://yago-knowledge.org/resource/wasBornIn> ?city .
+   ?city <http://yago-knowledge.org/resource/isLocatedIn> ?state .
+   ?state <http://yago-knowledge.org/resource/isLocatedIn> ?country .
+}

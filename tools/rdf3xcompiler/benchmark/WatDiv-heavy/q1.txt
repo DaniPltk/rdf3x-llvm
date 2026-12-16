@@ -1,0 +1,8 @@
+PREFIX foaf: <http://xmlns.com/foaf/>
+PREFIX gr: <http://purl.org/goodrelations/>
+PREFIX og: <http://ogp.me/ns#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rev: <http://purl.org/stuff/rev#>
+PREFIX sorg: <http://schema.org/>
+PREFIX wsdbm: <http://db.uwaterloo.ca/~galuc/wsdbm/>
+SELECT DISTINCT ?u WHERE { ?u wsdbm:makesPurchase ?pu . ?pu wsdbm:purchaseFor ?p . ?p rev:hasReview ?r . ?r rev:reviewer ?f . ?u wsdbm:friendOf ?f }

@@ -1,0 +1,4 @@
+# Advisors teaching two different courses the same advisee takes (double self-join on teacherOf/takesCourse). ~551M intermediate tuples.
+PREFIX ub: <http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?y WHERE { ?x ub:advisor ?y . ?y ub:teacherOf ?c1 . ?y ub:teacherOf ?c2 . ?x ub:takesCourse ?c1 . ?x ub:takesCourse ?c2 . FILTER (?c1 != ?c2) }

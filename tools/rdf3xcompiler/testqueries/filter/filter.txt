@@ -1,0 +1,8 @@
+PREFIX ex: <http://example.org/>
+
+SELECT ?person ?age
+WHERE {
+    ?person ex:age ?age .
+
+    FILTER (21 + 3 < ?age && ?age < 30 + 3 && ?age != 25)
+}

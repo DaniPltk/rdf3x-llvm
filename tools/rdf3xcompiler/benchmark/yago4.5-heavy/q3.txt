@@ -1,0 +1,5 @@
+# Birthplaces shared by two different actors in the same film (actor self-join). ~2.1G intermediate tuples; interpreter ~80 s.
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <http://schema.org/>
+SELECT DISTINCT ?c WHERE { ?m schema:actor ?a . ?m schema:actor ?b . ?a schema:birthPlace ?c . ?b schema:birthPlace ?c . FILTER (?a != ?b) }

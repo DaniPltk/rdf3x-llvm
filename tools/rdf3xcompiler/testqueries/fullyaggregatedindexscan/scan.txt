@@ -1,0 +1,6 @@
+PREFIX ex: <http://example.org/>
+
+SELECT ?value1
+WHERE {
+  ?value1 ?value2 ?value3 .
+}

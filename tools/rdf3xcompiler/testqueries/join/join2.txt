@@ -1,0 +1,9 @@
+PREFIX ex: <http://example.org/>
+
+SELECT DISTINCT ?p ?country WHERE {
+  ?p ex:worksAt ?o .
+  ?o ex:locatedIn ?c .
+  ?c ex:country ?country .
+  FILTER IN (?country, "Country 1", "Country 3")
+}
+ORDER BY ?country

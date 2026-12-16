@@ -1,0 +1,11 @@
+PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+# Complex, small: three generations of doctoral advisors all born in the same country (chain).
+SELECT ?student ?advisor ?grand ?country WHERE {
+  ?student <http://yago-knowledge.org/resource/doctoralAdvisor> ?advisor .
+  ?advisor <http://yago-knowledge.org/resource/doctoralAdvisor> ?grand .
+  ?student schema:birthPlace ?c1 . ?c1 schema:location ?country .
+  ?advisor schema:birthPlace ?c2 . ?c2 schema:location ?country .
+  ?grand schema:birthPlace ?c3 . ?c3 schema:location ?country .
+}

@@ -1,0 +1,4 @@
+# Co-authors of a full professor from the professor's own department (publication self-join). ~1.5G intermediate tuples.
+PREFIX ub: <http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?d WHERE { ?a2 rdf:type ub:FullProfessor . ?pub ub:publicationAuthor ?a1 . ?pub ub:publicationAuthor ?a2 . ?a1 ub:memberOf ?d . ?a2 ub:worksFor ?d . FILTER (?a1 != ?a2) }

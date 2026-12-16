@@ -1,0 +1,4 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <http://schema.org/>
+SELECT DISTINCT ?n1 WHERE { ?p schema:alumniOf ?u . ?q schema:alumniOf ?u . ?p schema:birthPlace ?b1 . ?q schema:birthPlace ?b2 . ?p schema:nationality ?n1 . ?q schema:nationality ?n2 . FILTER (?b1 = ?b2 || (?n1 = ?n2 && ?p != ?q)) }

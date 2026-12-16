@@ -1,0 +1,12 @@
+PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+# Complex, small: entities linked to both the capital 'London' and the capital 'Paris' (unbound predicates).
+SELECT DISTINCT ?p WHERE {
+  ?p ?x1 ?c1 .
+  ?p ?x2 ?c2 .
+  ?c1 rdf:type <http://yago-knowledge.org/resource/Capital_city> .
+  ?c2 rdf:type <http://yago-knowledge.org/resource/Capital_city> .
+  ?c1 rdfs:label "London"@en .
+  ?c2 rdfs:label "Paris"@en .
+}

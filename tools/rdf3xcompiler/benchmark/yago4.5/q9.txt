@@ -1,0 +1,13 @@
+PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+# Complex, big: pairs of alumni of the same school with the same nationality working for the same organisation (self-join, ~4.4M rows).
+SELECT DISTINCT ?p1 ?p2 ?org WHERE {
+  ?p1 schema:worksFor ?org .
+  ?p2 schema:worksFor ?org .
+  ?p1 schema:nationality ?n .
+  ?p2 schema:nationality ?n .
+  ?p1 schema:alumniOf ?school .
+  ?p2 schema:alumniOf ?school .
+  FILTER (?p1 != ?p2)
+}

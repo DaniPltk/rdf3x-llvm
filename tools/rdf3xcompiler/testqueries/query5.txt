@@ -1,0 +1,8 @@
+PREFIX ex: <http://example.org/>
+
+SELECT ?org (COUNT(?person) AS ?numPeople)
+WHERE {
+  ?person ex:worksAt ?org .
+}
+GROUP BY ?org
+ORDER BY DESC(?numPeople)
